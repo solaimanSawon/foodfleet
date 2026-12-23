@@ -1,6 +1,6 @@
 # FoodFleet — Food Delivery with Live Order Tracking
 
-**▶ Live Demo: [https://foodfleet-two.vercel.app](https://foodfleet-two.vercel.app)**
+**▶ Live Demo: [https://foodfleetbd.vercel.app](https://foodfleetbd.vercel.app)**
 
 A Foodpanda-style food delivery platform with an animated live-tracking map.
 
